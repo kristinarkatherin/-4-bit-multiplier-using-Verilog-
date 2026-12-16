@@ -64,7 +64,7 @@ Waveform.
 • Export the waveform by selecting File > Export > Waveform and save it as
 .png or .pdf.
 ## Output:
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/c9248d59-f396-47ed-bbee-42cf98ce3473" />
+<img width="854" height="480" alt="image" src="https://github.com/user-attachments/assets/ce0a7279-ab99-4f1c-a749-3a0a268a1e94" />
 
 ## Conclusion:
 • A 4-bit binary multiplier was successfully designed and simulated using
