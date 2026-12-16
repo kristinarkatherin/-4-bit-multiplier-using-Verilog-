@@ -73,4 +73,4 @@ Verilog HDL.
 results displayed in an 8-bit output.
 • This multiplier design is efficient and can be expanded to handle larger
 bitwidths.
-EXPT. NO. :6 DESIGN A 4-BIT BINARY DIVID
+
